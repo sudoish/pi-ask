@@ -1,0 +1,59 @@
+test/agent.test.ts
+  h_8a472ace01776f 1-199
+questions.ts
+  h_8a472ace01776f 1-74
+web.tsx
+  h_8a472ace01776f 1-20
+tool-name.ts
+  h_8a472ace01776f 1-2
+plugin.ts
+  h_8a472ace01776f 1-5
+worker.ts
+  h_8a472ace01776f 1-96
+contract.ts
+  h_8a472ace01776f 1-55
+plugin.json
+  h_8a472ace01776f 1-7
+messages.ts
+  h_8a472ace01776f 1-27
+LICENSE
+  h_8a472ace01776f 1-21
+tsconfig.json
+  h_8a472ace01776f 1-4
+test/browser/run.mjs
+  h_8a472ace01776f 1-235
+biome.json
+  h_8a472ace01776f 1
+README.md
+  h_8a472ace01776f 1-50
+package.json
+  h_8a472ace01776f 1-35
+package-lock.json
+  h_8a472ace01776f 1-3781
+server.ts
+  h_8a472ace01776f 1-9
+.gitignore
+  h_8a472ace01776f 1
+CHANGELOG.md
+  h_8a472ace01776f 1-7
+questions.module.css
+  h_8a472ace01776f 1-43
+test/browser/world.mjs
+  h_8a472ace01776f 1-34,36-37,39-134
+  h_8a472ace01776f 35,38
+test/questions.test.ts
+  h_8a472ace01776f 1-57
+questions-form.tsx
+  h_8a472ace01776f 1-337
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "bcecd4fb346d71204b3edd88130aa4b56c049102",
+  "prompts": {},
+  "humans": {
+    "h_8a472ace01776f": {
+      "author": "Thiago Pacheco <hi@sudoish.com>"
+    }
+  }
+}
