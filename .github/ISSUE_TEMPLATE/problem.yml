@@ -1,0 +1,15 @@
+name: Something doesn't work
+description: A question that doesn't show, an answer that is lost, a key that does something else
+body:
+  - type: textarea
+    attributes:
+      label: What you did, what happened, and what you expected
+      description: Leave out anything private the question or your answer says.
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Where
+      placeholder: Pi Roam 1.11.0, the Mac app (or Chrome on Linux), plugin 0.1.0, with or without pi-vim
+    validations:
+      required: true

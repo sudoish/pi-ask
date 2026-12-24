@@ -13,7 +13,15 @@ In Pi, press Cmd+K (Ctrl+K on Windows and Linux), open **Plugins**, press **Add 
 https://github.com/sudoish/pi-ask
 ```
 
-Agents have it from their next turn. Turn it off or remove it on the same page.
+Or in a terminal, where you have the `pi-roam` command (the Mac app doesn't add it):
+
+```sh
+pi-roam plugin install git:github.com/sudoish/pi-ask
+```
+
+Agents have it from their next turn. Turn it off or remove it on the Plugins page.
+
+It needs Pi Roam 1.10 or newer. It is tested on 1.10 and 1.11, in WebKit (the Mac app's engine) and Chromium.
 
 ## What you can do with it
 
@@ -46,12 +54,21 @@ once, mark what it recommends and say why. It still is the model that decides to
 come as text. Subagents don't have it: they report to their agent, which asks. Pi's own approvals (Admin for a while,
 making a thing) keep their own cards.
 
+## Good to know
+
+- **What it can do:** like every Pi plugin, its code runs with your Pi's rights and sees the page. It reads no files and
+  sends nothing anywhere by itself: your answers go into the conversation, and so to the model your agent uses. It has no
+  dependencies.
+- **It may need a fix after a Pi update.** A weekly test against the newest Pi tells when it does.
+- Another plugin that gives agents a tool for questions leaves them two to choose from. Keep one of them on.
+
 ## Working on it
 
 ```sh
 npm install --ignore-scripts
 npm run check && npm test
 npm run test:browser   # a throwaway Pi with pi-vim beside this folder's copy; PI_VIM names another folder
+                       # PI_ROAM_CLI names another Pi's dist/pi-roam.js
 ```
 
 It needs Pi Roam 1.10 and its Node (26.15.1) or newer. `questions.ts` says what a question and an answer are,

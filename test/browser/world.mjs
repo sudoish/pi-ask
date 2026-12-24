@@ -10,7 +10,8 @@ import { fileURLToPath } from "node:url";
 import { chromium, webkit } from "playwright";
 
 const PLUGIN = fileURLToPath(new URL("../../", import.meta.url));
-const PI = join(PLUGIN, "node_modules/@earendil-works/pi-roam/dist/pi-roam.js");
+/** Which Pi Roam: the one of `devDependencies`, or another's `dist/pi-roam.js`. */
+const PI = process.env.PI_ROAM_CLI ?? join(PLUGIN, "node_modules/@earendil-works/pi-roam/dist/pi-roam.js");
 const VIM = process.env.PI_VIM ?? join(homedir(), "dev/pi-vim");
 
 const textOf = (content) =>

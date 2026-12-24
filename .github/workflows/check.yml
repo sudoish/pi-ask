@@ -1,0 +1,40 @@
+name: Check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  # Pi Roam moves fast, and the plugin draws in its request cards: find out before people do.
+  schedule:
+    - cron: "17 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 26.15.1
+          cache: npm
+      - run: npm ci --ignore-scripts
+      - name: Take the newest Pi Roam
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        run: npm install --ignore-scripts --no-save @earendil-works/pi-roam@latest
+      - run: npm run check
+      - run: npm test
+      - name: Browsers (a download that hangs is tried again)
+        run: |
+          install="npx playwright install --with-deps webkit chromium-headless-shell"
+          timeout 240 $install || timeout 240 $install
+      # Beside this folder, not in it: a Pi takes no plugin that holds another.
+      - name: Vim keys, which the browser test answers with
+        run: git clone --depth 1 https://github.com/sudoish/pi-vim "$RUNNER_TEMP/pi-vim"
+      - run: npm run test:browser
+        env:
+          PI_VIM: ${{ runner.temp }}/pi-vim
