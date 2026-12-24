@@ -1,0 +1,22 @@
+.github/ISSUE_TEMPLATE/config.yml
+  h_8a472ace01776f 1
+.github/ISSUE_TEMPLATE/problem.yml
+  h_8a472ace01776f 1-15
+.github/workflows/check.yml
+  h_8a472ace01776f 1-40
+README.md
+  h_8a472ace01776f 16-24,57-64,71
+test/browser/world.mjs
+  h_8a472ace01776f 13-14
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "df7b75b25696d376001a31bb57ddb9b8febf5996",
+  "prompts": {},
+  "humans": {
+    "h_8a472ace01776f": {
+      "author": "Thiago Pacheco <hi@sudoish.com>"
+    }
+  }
+}
