@@ -1,0 +1,7 @@
+{
+	"$schema": "https://pi.dev/schemas/pi-roam-plugin.schema.json",
+	"name": "sudoish.ask",
+	"version": "0.1.0",
+	"title": "Questions",
+	"description": "What the agent needs from you, as something to pick instead of an answer to type: one choice, several, a yes or no or a few words, one question after another, with what the agent recommends marked."
+}

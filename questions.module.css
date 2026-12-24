@@ -1,0 +1,43 @@
+.question {
+	margin: 0;
+	overflow-wrap: anywhere;
+	font-weight: var(--semantic-font-weight-ui-selected);
+}
+
+.quiet {
+	margin: 0;
+	overflow-wrap: anywhere;
+	white-space: pre-wrap;
+	color: var(--semantic-color-text-secondary);
+	font: var(--semantic-typography-ui-secondary);
+}
+
+.option {
+	display: grid;
+	min-inline-size: 0;
+}
+
+.name {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 0 var(--semantic-dimension-space-gap-small);
+	overflow-wrap: anywhere;
+}
+
+/* Under the words of "Something else", past its control. */
+.own {
+	margin-inline-start: calc(var(--semantic-dimension-size-icon) + var(--semantic-dimension-space-gap-small));
+}
+
+.told {
+	display: grid;
+	gap: var(--semantic-dimension-space-gap-small);
+	margin: 0;
+	overflow-wrap: anywhere;
+}
+
+.told dd {
+	margin: 0;
+	white-space: pre-wrap;
+}
